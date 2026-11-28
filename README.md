@@ -1,3 +1,5 @@
+# IEL FULLSTACK - STORE API - Back-end
+
 ## Para rodar
 
 Descompacte o zip e execute npm install.
@@ -5,7 +7,7 @@ Copie .env.example para .env e ajuste as credenciais do MySQL e o JWT_SECRET. O 
 Use npm run dev para desenvolvimento ou npm start para produção. O servidor cria o banco, se ele não existir, e as tabelas ao subir.
 Use npm test para rodar os testes.
 
-# O que está implementado
+## O que está implementado
 
 Tabelas (seção 01): as seis tabelas, com created_at e updated_at nas três primeiras (usuários, categorias, produtos) e chaves estrangeiras com exclusão em cascata.
 Usuários: cadastro com senha em bcrypt, busca por ID, atualização, exclusão e geração do token JWT.
